@@ -1,0 +1,9 @@
+category,num_products,total_quantity_sold,total_revenue
+ELECTRONICS,2,3,118997.0
+Electronics,6,17,466483.0
+FASHION,2,8,12192.0
+Fashion,3,9,30191.0
+Groceries,2,16,11241.0
+electronics,1,4,7996.0
+fashion,2,5,21495.0
+groceries,2,26,7360.0
